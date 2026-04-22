@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberFood Delivery | Вадим Бойко</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🍔 CyberFood Delivery</h1>
+            <p>Система обробки замовлень (Promise Chains)</p>
+            <p class="author">Розробник: Вадим Бойко</p>
+        </header>
+
+        <main>
+            <div class="control-panel">
+                <button id="startOrderBtn" class="btn-order">Створити нове замовлення</button>
+            </div>
+
+            <div class="progress-tracker">
+                <div class="step" id="step1">1. Наявність</div>
+                <div class="step" id="step2">2. Резерв</div>
+                <div class="step" id="step3">3. Оплата</div>
+                <div class="step" id="step4">4. Доставка</div>
+            </div>
+
+            <div class="terminal">
+                <div class="terminal-header">🔴 Термінал операцій 서버</div>
+                <div id="logs" class="terminal-body">Очікування замовлення...</div>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
